@@ -1,0 +1,5 @@
+{
+  "name": "Deterministic NAT 1:4 Generator",
+  "description": "A professional tool for network engineers to generate deterministic NAT (1:4 ratio) iptables rules with port segmentation.",
+  "requestFramePermissions": []
+}
